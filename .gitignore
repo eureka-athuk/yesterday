@@ -1,6 +1,10 @@
 # локальная память — вне git, у каждого своя
 memory/local.md
 
+# файлы задач — вне git, у каждого свои (шаблон _template.md остаётся)
+memory/tasks/*
+!memory/tasks/_template.md
+
 # секреты
 .env
 .env.*
