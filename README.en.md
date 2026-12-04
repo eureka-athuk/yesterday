@@ -193,6 +193,6 @@ every time — work from where you left off.
 A working version, no installations yet: the recipe hasn't been run on someone else's harness. So far
 it's a hypothesis, not a product — but no longer pure invention: the mechanics of the task layer,
 reading the knowledge table of contents, the order of sources, and the honest limits worked live for
-a month in a working assistant (see `CHANGELOG/2026-11-23.md`). No license chosen.
+a month in a working assistant (see `CHANGELOG/2026-11-23.md`). Licensed under MIT (see `LICENSE`).
 
 *The name is `yesterday`: the assistant gets a yesterday.*
