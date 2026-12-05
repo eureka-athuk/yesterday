@@ -190,9 +190,17 @@ every time — work from where you left off.
 
 ## Project status
 
-A working version, no installations yet: the recipe hasn't been run on someone else's harness. So far
-it's a hypothesis, not a product — but no longer pure invention: the mechanics of the task layer,
-reading the knowledge table of contents, the order of sources, and the honest limits worked live for
-a month in a working assistant (see `CHANGELOG/2026-11-23.md`). Licensed under MIT (see `LICENSE`).
+A working version (the number lives in `VERSION`, not in prose). The recipe ran live for a month in
+a working assistant (task layer, knowledge table of contents, order of sources, honest limits — see
+`CHANGELOG/2026-11-23.md`), and on 04.12 it was installed by
+unfamiliar agents on **foreign** harnesses in empty folders with a real job: on
+`aider 0.86.2` (the T0 edge — it doesn't read `AGENTS.md`, the human supplies the files) and on
+`codex 0.174` (reads `AGENTS.md` natively and opens memory with tools). In both cases a fresh session
+correctly recalled the decision, the number and its provenance; on codex the "opened by itself"
+acceptance was reached. Details — `CHANGELOG/2026-12-04.md`.
+
+Still untested: the onboarding conversation with a **live** stranger (both installs were simulated by
+a task) and a harness that reads `AGENTS.md` only through a start hook (Claude Code and the like). So
+it is a working recipe, not yet a product. Licensed under MIT (see `LICENSE`).
 
 *The name is `yesterday`: the assistant gets a yesterday.*
