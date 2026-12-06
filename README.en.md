@@ -43,7 +43,7 @@ here.
 
 `AGENTS.md` — the explanation of how it works and the reproduction procedure (the main file for the
 assistant). `LAWS.md` — the three laws of memory with examples and checks. `templates/` — the files
-that will appear in your repo, including ready-made texts for the four rituals. `knowledge/` and
+that will appear in your repo, including ready-made texts for the five rituals. `knowledge/` and
 `CHANGELOG/` — how the recipe is built and how it has changed.
 
 ---
@@ -153,7 +153,7 @@ beyond it — risk, money, other people's promises. A promise without these cave
 
 ### Rituals
 
-Four actions that turn files into living memory:
+Five actions that turn files into living memory:
 
 - **introduction** — the first conversation: who you are, what you work on, what to call the
   assistant;
@@ -161,7 +161,10 @@ Four actions that turn files into living memory:
   the table of contents of the knowledge base** (pages are opened through it, not all loaded);
 - **writing** — verify the fact, choose the layer, write with confirmation, mark the event in the
   journal;
-- **review** — go through pages with an old date: update, shorten, or delete.
+- **review** — go through pages with an old date: update, shorten, or delete;
+- **dream** — an offline pass between sessions: reconcile memory with the journal and the running
+  system, correct what drifted, mark what is unverified; it does not add knowledge or delete pages —
+  that waits for the human.
 
 ### What it looks like in work
 
