@@ -198,12 +198,14 @@ a working assistant (task layer, knowledge table of contents, order of sources, 
 `CHANGELOG/2026-11-23.md`), and on 04.12 it was installed by
 unfamiliar agents on **foreign** harnesses in empty folders with a real job: on
 `aider 0.86.2` (the T0 edge — it doesn't read `AGENTS.md`, the human supplies the files) and on
-`codex 0.174` (reads `AGENTS.md` natively and opens memory with tools). In both cases a fresh session
-correctly recalled the decision, the number and its provenance; on codex the "opened by itself"
-acceptance was reached. Details — `CHANGELOG/2026-12-04.md`.
+`codex 0.174` (reads `AGENTS.md` natively and opens memory with tools), and on 06.12 it was checked on
+a **hook-only** harness (law and state injected into the prompt, tools disabled: a fresh session
+correctly recalled the person, the job and the decision, named the layers, and honestly did not
+simulate a write). In each case a fresh session correctly recalled the person, the job and the
+decision; on codex the "opened by itself" acceptance was reached. Details — `CHANGELOG/2026-12-04.md`
+and `CHANGELOG/2026-12-06.md`.
 
-Still untested: the onboarding conversation with a **live** stranger (both installs were simulated by
-a task) and a harness that reads `AGENTS.md` only through a start hook (Claude Code and the like). So
-it is a working recipe, not yet a product. Licensed under MIT (see `LICENSE`).
+Still untested: the onboarding conversation with a **live** stranger (all installs were simulated by a
+task). So it is a working recipe, not yet a product. Licensed under MIT (see `LICENSE`).
 
 *The name is `yesterday`: the assistant gets a yesterday.*
